@@ -42,3 +42,6 @@ All 3 misses (2018, 2021 and 2023) bloomed earlier than predicted, so the trees 
 
 Open `kyoto_bloom.ipynb` on GitHub, download it, and upload it to [Google Colab](https://colab.research.google.com). Then choose **Runtime > Run all**.
 
+##Data
+
+Peak bloom dates from [Our World in Data](https://ourworldindata.org/grapher/date-of-the-peak-cherry-tree-blossom-in-kyoto).
